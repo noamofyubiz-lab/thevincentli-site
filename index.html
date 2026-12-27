@@ -3,17 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>VINCENT LI // PROJECTS (thevincentli.com)</title>
-<meta name="description" content="Projects by Vincent Li — starting with the Frontier Tech Tree, an auditable 45-node primary-source intelligence system tracking frontier science and technology.">
-<meta property="og:title" content="VINCENT LI // PROJECTS (thevincentli.com)">
-<meta property="og:description" content="Frontier Tech Tree: 45 frontier technology nodes, 30 primary-source intelligence streams (S1-S30), 18 Holistic Deep Dives, and weekly intelligence briefs.">
+<title>Vincent Li — Passion Projects (thevincentli.com)</title>
+<meta name="description" content="Personal projects by Vincent Li — rabbit-hole builds around frontier tech, science, and investing.">
+<meta property="og:title" content="Vincent Li — thevincentli.com">
+<meta property="og:description" content="USPhysicsTeam '10 -> Harvard '15 Stats -> Citadel '16 -> Gigster '17 -> Hedge Fund &amp; Startups '25 -> Now. Building passion projects around frontier tech &amp; science.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://thevincentli.com/">
-<meta property="og:image" content="https://thevincentli.com/preview_techtree.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="VINCENT LI // PROJECTS">
-<meta name="twitter:description" content="Frontier Tech Tree — primary-source frontier technology DAG, multiplicative scoring, and Holistic Deep Dives.">
-<meta name="twitter:image" content="https://thevincentli.com/preview_techtree.png">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Vincent Li — thevincentli.com">
+<meta name="twitter:description" content="Passion projects around frontier tech, science, and investing.">
 <link rel="icon" type="image/svg+xml" href="./favicon.svg">
 <link rel="icon" type="image/png" sizes="180x180" href="./favicon-180.png">
 <link rel="shortcut icon" href="./favicon.ico">
@@ -29,7 +27,6 @@
     --border: #D4D4D8;
     --t1-fg: #065F46;
     --t1-bg: #E6F4EA;
-    --t1-wash: #F3F9F5;
     --t2-fg: #92400E;
     --t2-bg: #FEF3C7;
   }
@@ -50,31 +47,31 @@
     font-family: ui-monospace, 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'Liberation Mono', 'DejaVu Sans Mono', monospace;
     font-size: 12.6px;
     line-height: 1.56;
-    padding: 24px 24px 52px 24px;
+    padding: 28px 20px 56px 20px;
     overflow-x: clip;
   }
-  a, button {
+  a {
     touch-action: manipulation;
   }
   .page {
     width: 100%;
-    max-width: 1060px;
+    max-width: 920px;
     margin: 0 auto;
   }
 
-  /* MASTHEAD */
+  /* MASTHEAD & SELF INTRO */
   .masthead {
     border-top: 2px solid var(--ink);
     border-bottom: 1px solid var(--border);
-    padding: 12px 0 11px 0;
-    margin-bottom: 20px;
+    padding: 13px 0 13px 0;
+    margin-bottom: 22px;
   }
   .mast-top {
     display: flex;
     justify-content: space-between;
     align-items: baseline;
     flex-wrap: wrap;
-    gap: 8px 14px;
+    gap: 6px 12px;
   }
   .brand-group {
     display: flex;
@@ -85,7 +82,7 @@
   .brand {
     font-size: 18px;
     font-weight: 700;
-    letter-spacing: 0.9px;
+    letter-spacing: 0.7px;
     color: var(--ink);
     text-decoration: none;
   }
@@ -96,16 +93,29 @@
     color: var(--bg);
     padding: 1px 7px;
   }
-  .mast-count {
+  .mast-status {
     font-size: 11px;
     color: var(--muted);
-    font-weight: 700;
-    letter-spacing: 0.4px;
   }
-  .mast-sub {
-    margin-top: 6px;
+  .intro-copy {
+    margin-top: 8px;
+    font-size: 12.4px;
+    color: var(--ink-soft);
+    max-width: 72ch;
+  }
+  .bio-trail {
+    margin-top: 10px;
+    border: 1px solid var(--border);
+    background: var(--bg-alt);
+    padding: 7px 10px;
     font-size: 11.4px;
+    line-height: 1.5;
+    color: var(--ink);
+  }
+  .bio-label {
     color: var(--muted);
+    font-weight: 700;
+    margin-right: 6px;
   }
 
   /* SECTION HEADER */
@@ -117,7 +127,7 @@
     gap: 6px;
     font-size: 11.2px;
     font-weight: 700;
-    letter-spacing: 0.7px;
+    letter-spacing: 0.65px;
     text-transform: uppercase;
     border-bottom: 1px solid var(--ink);
     padding-bottom: 5px;
@@ -131,41 +141,47 @@
     color: var(--muted);
   }
 
-  /* PROJECT CARDS STACK */
-  .projects-list {
-    display: flex;
-    flex-direction: column;
-    gap: 18px;
+  /* COMPACT 2-COLUMN PROJECT GRID (SCALES TO FUTURE PROJECTS) */
+  .projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
   }
   .proj-card {
+    display: flex;
+    flex-direction: column;
     border: 1px solid var(--border);
     background: var(--surface);
+  }
+  .proj-card.is-wip {
+    border-style: dashed;
+    background: var(--bg);
   }
   .proj-head {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    flex-wrap: wrap;
-    gap: 8px 12px;
+    gap: 8px;
     background: var(--bg-alt);
     border-bottom: 1px solid var(--border);
-    padding: 10px 14px;
+    padding: 8px 11px;
   }
   .proj-title-wrap {
     display: flex;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 8px;
+    align-items: baseline;
+    gap: 6px;
+    min-width: 0;
   }
   .proj-idx {
-    font-size: 11px;
+    font-size: 10.6px;
     font-weight: 700;
     color: var(--muted);
+    flex-shrink: 0;
   }
   .proj-title {
-    font-size: 15.5px;
+    font-size: 13.6px;
     font-weight: 700;
-    letter-spacing: 0.4px;
+    letter-spacing: 0.25px;
   }
   .proj-title a {
     color: var(--ink);
@@ -174,79 +190,52 @@
   .proj-title a:hover {
     text-decoration: underline;
   }
-  .tag-active {
-    display: inline-block;
-    font-size: 10.2px;
+  .tag-live {
+    font-size: 9.8px;
     font-weight: 700;
     color: var(--t1-fg);
     background: var(--t1-bg);
     border: 1px solid var(--t1-fg);
     padding: 1px 6px;
     white-space: nowrap;
+    flex-shrink: 0;
   }
-  .proj-url-top {
-    font-size: 11.2px;
+  .tag-wip {
+    font-size: 9.8px;
     font-weight: 700;
-    color: var(--ink);
-    text-decoration: none;
-    border-bottom: 1px dotted var(--ink);
+    color: var(--t2-fg);
+    background: var(--t2-bg);
+    border: 1px solid var(--t2-fg);
+    padding: 1px 6px;
     white-space: nowrap;
-  }
-  .proj-url-top:hover {
-    color: var(--t1-fg);
-    border-bottom-color: var(--t1-fg);
+    flex-shrink: 0;
   }
 
   .proj-body {
-    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 11px 12px 12px 12px;
   }
   .proj-desc {
-    font-size: 12.6px;
-    line-height: 1.58;
-    color: var(--ink-soft);
-    margin-bottom: 12px;
-    max-width: 88ch;
-  }
-
-  /* ASCII SPEC TREE */
-  .spec-tree {
-    border: 1px solid var(--border);
-    background: var(--bg);
-    padding: 9px 12px;
-    margin-bottom: 13px;
-    font-size: 11.4px;
+    font-size: 12px;
     line-height: 1.54;
     color: var(--ink-soft);
+    margin-bottom: 10px;
   }
-  .spec-tree-hdr {
-    font-size: 10.4px;
-    font-weight: 700;
-    color: var(--ink);
-    letter-spacing: 0.5px;
-    text-transform: uppercase;
-    margin-bottom: 4px;
-  }
-  .spec-line {
-    white-space: normal;
-    padding-left: 18px;
-    text-indent: -18px;
-  }
-  .conn {
+  .proj-meta {
+    font-size: 10.6px;
     color: var(--muted);
-    user-select: none;
+    border-top: 1px dotted var(--border);
+    padding-top: 7px;
+    margin-bottom: 11px;
   }
-  .spec-k {
-    font-weight: 700;
-    color: var(--ink);
-  }
-
-  /* ACTION BAR */
-  .proj-actions {
+  .proj-links {
+    margin-top: auto;
     display: flex;
     align-items: center;
     flex-wrap: wrap;
-    gap: 8px;
-    margin-bottom: 14px;
+    gap: 6px;
   }
   .btn-primary {
     display: inline-flex;
@@ -254,12 +243,11 @@
     background: var(--t1-bg);
     color: var(--t1-fg);
     border: 1px solid var(--t1-fg);
-    padding: 5px 12px;
+    padding: 4px 9px;
     font-family: inherit;
-    font-size: 11.4px;
+    font-size: 10.8px;
     font-weight: 700;
     text-decoration: none;
-    cursor: pointer;
     white-space: nowrap;
   }
   .btn-primary:hover {
@@ -272,12 +260,11 @@
     background: var(--bg);
     color: var(--ink);
     border: 1px solid var(--border);
-    padding: 5px 10px;
+    padding: 4px 8px;
     font-family: inherit;
-    font-size: 11px;
+    font-size: 10.5px;
     font-weight: 700;
     text-decoration: none;
-    cursor: pointer;
     white-space: nowrap;
   }
   .btn-sec:hover {
@@ -285,86 +272,32 @@
     background: var(--bg-alt);
   }
 
-  /* PREVIEW FRAME */
-  .preview-box {
-    border: 1px solid var(--border);
-    background: var(--bg);
-  }
-  .preview-bar {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 6px 10px;
-    background: var(--bg-alt);
-    border-bottom: 1px solid var(--border);
-    padding: 5px 10px;
-    font-size: 10.4px;
-    color: var(--muted);
-  }
-  .preview-bar-left {
-    font-weight: 700;
-    color: var(--ink);
-    letter-spacing: 0.3px;
-  }
-  .preview-bar-right {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-  }
-  .btn-prev-toggle {
-    font-family: inherit;
-    font-size: 10.2px;
-    font-weight: 700;
+  /* PLAYFUL PLACEHOLDER BODY */
+  .wip-stage {
+    margin-top: auto;
+    border: 1px dotted var(--border);
     background: var(--surface);
-    color: var(--ink);
-    border: 1px solid var(--border);
-    padding: 2px 7px;
-    cursor: pointer;
+    padding: 9px 10px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .wip-emoji {
+    font-size: 20px;
+    line-height: 1;
     white-space: nowrap;
+    flex-shrink: 0;
   }
-  .btn-prev-toggle:hover {
-    border-color: var(--ink);
-  }
-  .btn-prev-toggle.live-on {
-    background: var(--t1-bg);
-    color: var(--t1-fg);
-    border-color: var(--t1-fg);
-  }
-  .preview-stage {
-    display: block;
-    width: 100%;
-    background: var(--bg);
-  }
-  .preview-img-link {
-    display: block;
-    width: 100%;
-    text-decoration: none;
-  }
-  .preview-img {
-    display: block;
-    width: 100%;
-    height: auto;
-    border: none;
-  }
-  .preview-iframe {
-    display: none;
-    width: 100%;
-    height: 600px;
-    border: none;
-    background: var(--bg);
-  }
-  .preview-box.is-live .preview-img-link {
-    display: none;
-  }
-  .preview-box.is-live .preview-iframe {
-    display: block;
+  .wip-note {
+    font-size: 11.2px;
+    line-height: 1.45;
+    color: var(--muted);
   }
 
   /* FOOTER */
   .footer {
-    margin-top: 26px;
-    border-top: 1px solid var(--ink);
+    margin-top: 28px;
+    border-top: 1px solid var(--border);
     padding-top: 9px;
     display: flex;
     justify-content: space-between;
@@ -375,28 +308,21 @@
     color: var(--muted);
   }
 
-  /* MOBILE RESPONSIVE (<= 768px) */
-  @media screen and (max-width: 768px) {
+  /* MOBILE RESPONSIVE (<= 720px) */
+  @media screen and (max-width: 720px) {
     body {
-      padding: 14px 12px calc(32px + env(safe-area-inset-bottom)) 12px;
+      padding: 16px 12px calc(32px + env(safe-area-inset-bottom)) 12px;
       font-size: 13px;
     }
-    .brand { font-size: 16px; }
-    .proj-head { padding: 9px 10px; }
-    .proj-body { padding: 10px; }
-    .proj-title { font-size: 14.5px; }
-    .proj-actions { gap: 6px; }
+    .brand { font-size: 16.5px; }
+    .projects-grid {
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
     .btn-primary, .btn-sec {
-      min-height: 36px;
-      padding: 6px 10px;
-      font-size: 11.4px;
-    }
-    .btn-prev-toggle {
-      min-height: 30px;
-      padding: 4px 8px;
-    }
-    .preview-iframe {
-      height: 500px;
+      min-height: 34px;
+      padding: 5px 10px;
+      font-size: 11px;
     }
     .footer {
       flex-direction: column;
@@ -414,112 +340,81 @@
         <a class="brand" href="/">VINCENT LI</a>
         <span class="domain-tag">thevincentli.com</span>
       </div>
-      <span class="mast-count">PROJECTS INDEX // 01 ACTIVE</span>
+      <span class="mast-status">personal notebook &amp; passion projects</span>
     </div>
-    <div class="mast-sub">
-      Projects &amp; primary-source research systems built by Vincent Li.
+    <p class="intro-copy">
+      Hey, I'm Vince. I use this corner of the internet to share side projects and rabbit holes I'm tinkering on &mdash; mostly around frontier tech, science, and investing.
+    </p>
+    <div class="bio-trail" aria-label="Background">
+      <span class="bio-label">[TRAIL]</span>USPhysicsTeam '10 -&gt; Harvard '15 Stats -&gt; Citadel '16 -&gt; Gigster '17 -&gt; Hedge Fund &amp; Startups '25 -&gt; Now
     </div>
   </header>
 
   <main>
     <div class="sec-hdr">
-      <span>01 // PROJECTS</span>
-      <span class="sec-note">1 Active Project &middot; Click preview or title to open</span>
+      <span>PROJECTS</span>
+      <span class="sec-note">1 live &middot; more on the way</span>
     </div>
 
-    <section class="projects-list" aria-label="Projects">
+    <section class="projects-grid" aria-label="Projects">
 
-      <!-- PROJECT CARD 01: FRONTIER TECH TREE -->
-      <article class="proj-card" id="project-frontier-tech-tree">
+      <!-- PROJECT 01 -->
+      <article class="proj-card" id="project-01-techtree">
         <div class="proj-head">
           <div class="proj-title-wrap">
             <span class="proj-idx">[01]</span>
-            <h1 class="proj-title"><a href="https://techtree.thevincentli.com/" target="_blank" rel="noopener noreferrer">FRONTIER TECH TREE</a></h1>
-            <span class="tag-active">[ACTIVE &middot; v30.8]</span>
+            <h2 class="proj-title"><a href="https://techtree.thevincentli.com/" target="_blank" rel="noopener noreferrer">Frontier Tech Tree</a></h2>
           </div>
-          <a class="proj-url-top" href="https://techtree.thevincentli.com/" target="_blank" rel="noopener noreferrer">techtree.thevincentli.com &rarr;</a>
+          <span class="tag-live">[LIVE]</span>
         </div>
-
         <div class="proj-body">
           <p class="proj-desc">
-            An auditable, primary-source intelligence system mapping <b>45 frontier technology paradigms</b> as a directed acyclic graph across <b>INFO/CRYPTO/AI</b>, <b>ENERGY/INFRA</b>, <b>BIOTECH</b>, and <b>SILICON/ROBOTICS</b>. Every node is scored multiplicatively on three filters (<code>100 &times; Contrarian &times; Great Product &times; Consequential</code>) against <b>30 automated firehose streams</b> (arXiv, clinical trials, SEC/USPTO/EPO filings, NIH/NSF grants, STEM laureate &amp; PhD lineages, and disconfirmation sensors) to isolate high-asymmetry public equities, private pioneers, and startup builds.
+            My running map of frontier tech &mdash; 45 paradigms across AI/crypto, energy, biotech, and robotics wired into a dependency tree, fed by 30 automated primary-source streams. Built to cut through hype, check everything against papers and filings, and spot what's actually worth building or backing.
           </p>
-
-          <div class="spec-tree" aria-label="Frontier Tech Tree technical summary">
-            <div class="spec-tree-hdr">SYSTEM SPEC // techtree.thevincentli.com</div>
-            <div class="spec-line"><span class="conn">├── </span><span class="spec-k">Coverage:</span> 45 DAG nodes (4 domains) &middot; 18 Holistic Deep Dives (Top-10 active + 8 archived) &middot; P80 gate = 26.56</div>
-            <div class="spec-line"><span class="conn">├── </span><span class="spec-k">Pipeline:</span> 30 orthogonal streams (S1&ndash;S30 &middot; 1,463 sources) incl. 7,097 Master Talent Index &amp; 29 verified STEM award lineages</div>
-            <div class="spec-line"><span class="conn">├── </span><span class="spec-k">Current Leaders:</span> #1 #ORALPEP (55.9) &middot; #2 #ROBOTAXI (48.5) &middot; #3 #LEAN (46.9) &middot; #4 #CARTCELL (45.0) &middot; #5 #BCI (37.9)</div>
-            <div class="spec-line"><span class="conn">└── </span><span class="spec-k">Cadence:</span> Updated 1&ndash;2&times;/week with audited Weekly Brief &amp; reverse-chronological archive</div>
+          <div class="proj-meta">
+            ├── techtree.thevincentli.com &middot; 45 nodes &middot; 18 deep dives &middot; updated 1&ndash;2&times;/wk
           </div>
-
-          <div class="proj-actions">
-            <a class="btn-primary" href="https://techtree.thevincentli.com/" target="_blank" rel="noopener noreferrer">[OPEN TECHTREE.THEVINCENTLI.COM &rarr;]</a>
-            <a class="btn-sec" href="https://techtree.thevincentli.com/latest.html" target="_blank" rel="noopener noreferrer">[WEEKLY BRIEF]</a>
-            <a class="btn-sec" href="https://techtree.thevincentli.com/issues.html" target="_blank" rel="noopener noreferrer">[PAST ISSUES]</a>
-            <a class="btn-sec" href="https://techtree.thevincentli.com/deepdives" target="_blank" rel="noopener noreferrer">[TOP 10 DEEPDIVES]</a>
+          <div class="proj-links">
+            <a class="btn-primary" href="https://techtree.thevincentli.com/" target="_blank" rel="noopener noreferrer">[open site &rarr;]</a>
+            <a class="btn-sec" href="https://techtree.thevincentli.com/latest.html" target="_blank" rel="noopener noreferrer">[weekly brief]</a>
+            <a class="btn-sec" href="https://techtree.thevincentli.com/deepdives" target="_blank" rel="noopener noreferrer">[deep dives]</a>
           </div>
+        </div>
+      </article>
 
-          <div class="preview-box" id="prevBoxTechTree">
-            <div class="preview-bar">
-              <span class="preview-bar-left">[PREVIEW // https://techtree.thevincentli.com/ &middot; v30.8]</span>
-              <div class="preview-bar-right">
-                <button type="button" class="btn-prev-toggle" id="btnTogglePreview" data-live-url="https://techtree.thevincentli.com/" aria-pressed="false">[LOAD LIVE PREVIEW]</button>
-              </div>
-            </div>
-            <div class="preview-stage">
-              <a class="preview-img-link" href="https://techtree.thevincentli.com/" target="_blank" rel="noopener noreferrer" aria-label="Open Frontier Tech Tree at techtree.thevincentli.com">
-                <img class="preview-img" src="./preview_techtree.png" alt="Frontier Tech Tree live dashboard preview showing 45 frontier technology nodes across 4 domains and the #ORALPEP 3-filter scoring breakdown" width="1440" height="816" loading="eager">
-              </a>
-              <iframe class="preview-iframe" id="prevIframeTechTree" title="Frontier Tech Tree Live Preview" loading="lazy" referrerpolicy="no-referrer"></iframe>
-            </div>
+      <!-- PROJECT 02 PLACEHOLDER -->
+      <article class="proj-card is-wip" id="project-02-next">
+        <div class="proj-head">
+          <div class="proj-title-wrap">
+            <span class="proj-idx">[02]</span>
+            <h2 class="proj-title">Next Rabbit Hole</h2>
+          </div>
+          <span class="tag-wip">[UNDER CONSTRUCTION]</span>
+        </div>
+        <div class="proj-body">
+          <p class="proj-desc">
+            Reserved for the next passion project. Still sketching ideas, reading papers, and breaking prototypes before anything earns a link here.
+          </p>
+          <div class="wip-stage">
+            <span class="wip-emoji" role="img" aria-label="Dog and cat supervising under construction">🐶 🐱 🚧</span>
+            <span class="wip-note">Under construction &mdash; dog &amp; cat currently supervising the build. Check back soon.</span>
           </div>
         </div>
       </article>
 
       <!--
-        ======================================================================
-        ADD PROJECT 02 HERE: Copy the <article class="proj-card"> block above,
-        increment [01] -> [02], update title/link/description/preview image,
-        and update "01 ACTIVE" in the masthead.
-        ======================================================================
+        ADD PROJECT 03 HERE:
+        Duplicate the PROJECT 01 <article class="proj-card"> block above and increment [02] -> [03].
       -->
 
     </section>
   </main>
 
   <footer class="footer">
-    <span>THEVINCENTLI.COM // PROJECTS INDEX (v1.0)</span>
-    <span>LIGHT-MODE PURE-ASCII SPEC &middot; ZERO DEPENDENCIES</span>
+    <span>thevincentli.com</span>
+    <span>plain html/css &middot; built for fun</span>
   </footer>
 
 </div>
-
-<script>
-(function () {
-  const btn = document.getElementById("btnTogglePreview");
-  const box = document.getElementById("prevBoxTechTree");
-  const frame = document.getElementById("prevIframeTechTree");
-  if (!btn || !box || !frame) return;
-
-  btn.addEventListener("click", function () {
-    const goingLive = !box.classList.contains("is-live");
-    if (goingLive) {
-      if (!frame.getAttribute("src")) {
-        frame.setAttribute("src", btn.getAttribute("data-live-url"));
-      }
-      box.classList.add("is-live");
-      btn.classList.add("live-on");
-      btn.setAttribute("aria-pressed", "true");
-      btn.textContent = "[BACK TO SNAPSHOT]";
-    } else {
-      box.classList.remove("is-live");
-      btn.classList.remove("live-on");
-      btn.setAttribute("aria-pressed", "false");
-      btn.textContent = "[LOAD LIVE PREVIEW]";
-    }
-  });
-})();
-</script>
 </body>
 </html>
