@@ -20,12 +20,14 @@
   :root {
     --bg: #FAF9F6;
     --surface: #FFFFFF;
+    --surface-hero: #F3F2EC;
     --surface-wip: rgba(250, 249, 246, 0.84);
     --ink: #141414;
     --ink-body: #3A3A40;
     --muted: #666666;
     --faint: #8E8E93;
     --border: #D4D4D8;
+    --border-hero: #C9C7BF;
     --border-soft: #E5E4DF;
     --t1-fg: #065F46;
     --t1-bg: #E6F4EA;
@@ -69,12 +71,13 @@
     padding: 48px 24px 64px 24px;
   }
 
-  /* ARCHITECTURAL TITLE BLOCK — MATCHED SURFACE, BORDER & 20px INNER RAIL TO CARDS BELOW */
+  /* ARCHITECTURAL HEADER PLATE — MATTE ARCHIVAL FILL + 1px INK TOP HAIRLINE (ZERO EXTRA ELEMENTS) */
   .hero {
     border: 1px solid var(--border);
-    background: var(--surface);
-    padding: 20px 20px 16px 20px;
-    margin-bottom: 32px;
+    border-top-color: var(--ink);
+    background: var(--surface-hero);
+    padding: 22px 20px 18px 20px;
+    margin-bottom: 34px;
   }
   .hero-name {
     font-size: 22px;
@@ -93,11 +96,11 @@
     color: var(--ink-body);
   }
 
-  /* FLUSH-LEFT CAREER TRAIL (NO DANGLING VERTICAL PIPE; CRISP INTERNAL HAIRLINE) */
+  /* FLUSH-LEFT CAREER TRAIL (DOTTED INTERNAL HAIRLINE TO SEPARATE FROM CARD DIVIDERS) */
   .trail {
     margin-top: 14px;
     padding-top: 12px;
-    border-top: 1px solid var(--border-soft);
+    border-top: 1px dotted var(--border-hero);
     font-size: 11px;
     line-height: 1.7;
     color: var(--muted);
