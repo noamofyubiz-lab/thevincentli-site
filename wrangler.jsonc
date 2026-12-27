@@ -1,0 +1,22 @@
+{
+  "name": "thevincentli-site",
+  "main": "./worker.js",
+  "compatibility_date": "2026-12-27",
+  "workers_dev": true,
+  "routes": [
+    {
+      "pattern": "thevincentli.com",
+      "custom_domain": true
+    },
+    {
+      "pattern": "www.thevincentli.com",
+      "custom_domain": true
+    }
+  ],
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    "run_worker_first": true
+  }
+}
