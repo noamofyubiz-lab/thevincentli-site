@@ -4,14 +4,14 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Vincent Li</title>
-<meta name="description" content="Independent projects by Vincent Li — primary-source research systems across frontier technology, science, and investing.">
+<meta name="description" content="Independent projects across frontier technology, science, and investing.">
 <meta property="og:title" content="Vincent Li">
-<meta property="og:description" content="USPhysicsTeam '10 -> Harvard '15 Stats -> Citadel '16 -> Gigster '17 -> Hedge Fund &amp; Startups '25 -> Now. Independent projects across frontier technology, science, and investing.">
+<meta property="og:description" content="Independent projects across frontier technology, science, and investing.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://thevincentli.com/">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Vincent Li">
-<meta name="twitter:description" content="Independent projects grounded in primary literature, empirical data, and first principles.">
+<meta name="twitter:description" content="Independent projects across frontier technology, science, and investing.">
 <link rel="icon" type="image/svg+xml" href="./favicon.svg">
 <link rel="icon" type="image/png" sizes="180x180" href="./favicon-180.png">
 <link rel="shortcut icon" href="./favicon.ico">
@@ -49,7 +49,7 @@
     font-family: ui-monospace, 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'Liberation Mono', 'DejaVu Sans Mono', monospace;
     font-size: 13px;
     line-height: 1.65;
-    padding: 64px 24px 64px 24px;
+    padding: 56px 32px 64px 32px;
     overflow-x: clip;
   }
   a {
@@ -58,11 +58,11 @@
   }
   .page {
     width: 100%;
-    max-width: 820px;
+    max-width: 1120px;
     margin: 0 auto;
   }
 
-  /* QUIET EDITORIAL HEADER */
+  /* QUIET EDITORIAL HEADER (FULL WIDTH) */
   .hero {
     margin-bottom: 44px;
   }
@@ -78,18 +78,19 @@
   }
   .hero-intro {
     margin-top: 12px;
+    width: 100%;
     font-size: 13px;
     line-height: 1.68;
     color: var(--ink-body);
-    max-width: 64ch;
   }
 
   /* CLEAN HAIRLINE CAREER TRAIL */
   .trail {
-    margin-top: 20px;
-    padding: 11px 0 11px 14px;
+    margin-top: 18px;
+    width: 100%;
+    padding: 10px 0 10px 14px;
     border-left: 1px solid var(--ink);
-    font-size: 11.6px;
+    font-size: 11.8px;
     line-height: 1.75;
     color: var(--muted);
   }
@@ -127,11 +128,11 @@
     color: var(--faint);
   }
 
-  /* COMPACT 2-COLUMN PROJECT GRID */
+  /* FULL-WIDTH 2-COLUMN PROJECT GRID */
   .projects-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 16px;
+    gap: 18px;
   }
   .proj-card {
     display: flex;
@@ -158,11 +159,21 @@
     gap: 8px;
     margin-bottom: 10px;
   }
+  .card-meta-left {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    min-width: 0;
+  }
   .card-num {
     font-size: 10.6px;
     font-weight: 700;
     letter-spacing: 0.06em;
     color: var(--faint);
+  }
+  .card-date {
+    font-size: 10.4px;
+    color: var(--muted);
   }
   .tag-live {
     font-size: 9.8px;
@@ -322,7 +333,7 @@
   <header class="hero">
     <h1 class="hero-name"><a href="/">Vincent Li</a></h1>
     <p class="hero-intro">
-      Independent projects across frontier technology, science, and investing &mdash; grounded in primary literature, empirical data, and first principles.
+      Independent projects across frontier technology, science, and investing.
     </p>
     <div class="trail" aria-label="Background">
       USPhysicsTeam '10<span class="trail-arrow">-&gt;</span>Harvard '15 Stats<span class="trail-arrow">-&gt;</span>Citadel '16<span class="trail-arrow">-&gt;</span>Gigster '17<span class="trail-arrow">-&gt;</span>Hedge Fund &amp; Startups '25<span class="trail-arrow">-&gt;</span><span class="trail-now">Now</span>
@@ -340,7 +351,10 @@
       <!-- PROJECT 01 -->
       <article class="proj-card" id="project-01-techtree">
         <div class="card-top">
-          <span class="card-num">01</span>
+          <div class="card-meta-left">
+            <span class="card-num">01</span>
+            <span class="card-date">Launched 2026-12-27</span>
+          </div>
           <span class="tag-live">[LIVE]</span>
         </div>
         <h2 class="card-title">
@@ -362,13 +376,14 @@
       <!-- PROJECT 02 PLACEHOLDER -->
       <article class="proj-card is-wip" id="project-02-next">
         <div class="card-top">
-          <span class="card-num">02</span>
+          <div class="card-meta-left">
+            <span class="card-num">02</span>
+            <span class="card-date">TBD</span>
+          </div>
           <span class="tag-wip">[UNDER CONSTRUCTION]</span>
         </div>
         <h2 class="card-title">Next Project</h2>
-        <p class="card-desc">
-          Next independent build in research and prototyping. Details publish here once the evidence holds up.
-        </p>
+        <p class="card-desc">[]</p>
         <div class="wip-bar">
           <span class="wip-emoji" role="img" aria-label="Dog and cat supervising under construction">🐶 🐱 🚧</span>
           <span class="wip-note">Under construction &mdash; supervised by the house dog and cat.</span>
